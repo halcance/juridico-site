@@ -1,0 +1,46 @@
+<header class="main_menu home_menu">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <nav class="navbar navbar-expand-lg navbar-light">
+                        <a class="navbar-brand" href="index.php"> <img src="img/logo.png" alt="logo" width="40%"> </a>
+                        <button class="navbar-toggler" type="button" data-toggle="collapse"
+                            data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="menu_icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse main-menu-item" id="navbarSupportedContent">
+                            <ul class="navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="index.php">Início</a>
+                                </li>
+                                
+                                <li class="nav-item">
+                                    <a class="nav-link" href="constituicao.php">Constituição</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="codigopenal.php">Código Penal</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="calculadora-penal.php">Calculadora</a>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="blog.php" id="navbarDropdown"
+                                        role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        Documentação
+                                    </a>
+                                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                        <a class="dropdown-item" href="regimentointerno.php">Regimento Interno</a>
+                                        <a class="dropdown-item" href="codigoprocessual.php">Código Processual</a>
+                                      <a class="dropdown-item" href="condutacavalaria.php">Código Conduta Cavalaria</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="/" class="d-none d-sm-block menu_btn nav-link disabled">Administração</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
